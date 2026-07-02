@@ -1,0 +1,277 @@
+{
+"metadata": {
+"grade": "Primary 5",
+"subject": "General Studies",
+"delivery_sequence": [
+                {"step": 1, "type": "teaching_material", "format": "Video", "reference_title": "A Tour of Common Household Items | Home Explorer for Kids"},
+                {"step": 2, "type": "assessment", "format": "multiple_choice"},
+                {"step": 3, "type": "teaching_material", "format": "Slide Deck", "reference_title": "Exploring_Our_Home_Common_Items.pdf"},
+                {"step": 4, "type": "assessment", "format": "true_false"},
+                {"step": 5, "type": "assessment", "format": "sequencing"},
+                {"step": 6, "type": "teaching_material", "format": "PDF", "reference_title": "Common_Household_Items_Guide"},
+                {"step": 7, "type": "assessment", "format": "matching"},
+                {"step": 8, "type": "assessment", "format": "fill_in_blanks"}
+            ]
+},
+
+
+"lesson_content": {
+"title": "Common_Household_Items_Guide.pdf",
+"summary": "This document introduces students to everyday items found in a typical home. It organizes household objects by room — kitchen, bedroom, bathroom, and living room — and explains what each item is used for. Students learn to identify common tools and appliances such as a refrigerator, stove, bed, wardrobe, toothbrush, and sofa, and understand how these items support daily living. The text also covers the materials items are commonly made from, such as wood, metal, plastic, and fabric, and explains why certain materials are chosen for specific purposes. For example, metal pots conduct heat well for cooking, while fabric curtains soften light and add privacy. Basic safety habits are introduced, including keeping sharp knives out of reach, unplugging appliances when not in use, and storing cleaning products away from food."
+},
+
+"learning_objectives": [
+"Identify common household items and the rooms where they are typically found.",
+"Describe the everyday purpose of common household tools and appliances.",
+"Recognize common materials used in household items and explain why they are suitable.",
+"Apply basic safety habits when using and storing household items."
+],
+
+"teaching_materials": [
+{
+  "type": "Slide Deck",
+  "title": "Exploring_Our_Home_Common_Items.pdf",
+  "description": "This slide deck walks students through a virtual tour of a home, room by room. In the kitchen, students see items such as a refrigerator, microwave, cutting board, and utensils. In the bedroom, they explore a bed, pillow, lamp, and wardrobe. The bathroom section covers a sink, mirror, towel, and toothbrush, while the living room introduces a sofa, television, bookshelf, and coffee table.",
+  "slides": [
+    {
+      "page": 1,
+      "title": "🏠 Welcome to the Home Tour!",
+      "content": "Today we will explore the different rooms in a house and discover the common items found in each one. Let's start our journey!"
+    },
+    {
+      "page": 2,
+      "title": "🍳 The Kitchen",
+      "content": "The kitchen is where we prepare meals. Common items include: Refrigerator (keeps food cold), Microwave (heats food quickly), Cutting Board (for chopping), and Utensils (for cooking and eating)."
+    },
+    {
+      "page": 3,
+      "title": "🛏️ The Bedroom",
+      "content": "The bedroom is where we rest and sleep. Common items include: Bed (for sleeping), Pillow (supports your head), Lamp (provides light for reading), and Wardrobe (stores clothes)."
+    },
+    {
+      "page": 4,
+      "title": "🚿 The Bathroom",
+      "content": "The bathroom is where we clean ourselves. Common items include: Sink (for washing hands), Mirror (to see your reflection), Towel (to dry off), and Toothbrush (to clean your teeth)."
+    },
+    {
+      "page": 5,
+      "title": "🛋️ The Living Room",
+      "content": "The living room is where we relax and spend time with family. Common items include: Sofa (for sitting), Television (for entertainment), Bookshelf (to store books), and Coffee Table (to hold drinks or snacks)."
+    },
+    {
+      "page": 6,
+      "title": "🔒 Safety & Organization Tips",
+      "content": "Always return items to their proper place. Keep sharp knives away from children. Unplug electrical appliances when not in use. Store cleaning products safely away from food."
+    }
+  ]
+},
+{
+"type": "Video",
+"title": "A Tour of Common Household Items | Home Explorer for Kids",
+"description": "This animated educational video takes young learners on a guided walk through a family home. Starting at the front door, the host introduces familiar objects room by room, explaining what each item does and why it belongs in that space. The video uses clear visuals and simple language to help students connect names with real objects they see every day. It also includes short segments on keeping the home tidy, handling fragile items with care, and asking an adult for help with appliances or cleaning products. The episode ends with a quick recap quiz to reinforce key vocabulary."
+},
+{
+"type": "PDF",
+"title": "Common_Household_Items_Guide",
+"description": "This educational packet by MakerSpark helps students build practical knowledge of everyday objects in the home. It begins with a labeled diagram of a house divided into four main areas: kitchen, bedroom, bathroom, and living room. Each section lists common items, their uses, and typical materials. The guide explains how household items make daily routines easier — from preparing meals and sleeping comfortably to staying clean and relaxing with family. It also introduces responsible habits such as wiping spills promptly, storing sharp tools safely, and turning off lights to save energy. The material concludes with comprehension exercises, including multiple-choice, matching, and fill-in-the-blank questions, to reinforce vocabulary and understanding."
+}
+],
+
+
+"assessments": {
+"multiple_choice": {
+"difficulty": "Easy",
+"number_of_questions": 5,
+"questions": [
+{
+"question": "Which room would you most likely find a refrigerator and a stove?",
+"choices": [
+"A: Kitchen",
+"B: Bedroom",
+"C: Bathroom",
+"D: Living room"
+],
+"correct_answer": "A"
+},
+
+{
+"question": "What is the main purpose of a toothbrush?",
+"choices": [
+"A: To clean your teeth",
+"B: To cut vegetables",
+"C: To store clothes",
+"D: To light up a room"
+],
+"correct_answer": "A"
+},
+
+{
+"question": "Which material is commonly used to make cooking pots because it conducts heat well?",
+"choices": [
+"A: Metal",
+"B: Paper",
+"C: Fabric",
+"D: Glass only"
+],
+"correct_answer": "A"
+},
+
+{
+"question": "Where should cleaning products be stored to keep the home safe?",
+"choices": [
+"A: In a locked or high cupboard, away from food and children",
+"B: On the kitchen counter next to snacks",
+"C: Under a child's bed",
+"D: Beside the toothbrush in the bathroom"
+],
+"correct_answer": "A"
+},
+
+{
+"question": "Which item is mainly used for sitting and relaxing while watching television?",
+"choices": [
+"A: Sofa",
+"B: Wardrobe",
+"C: Cutting board",
+"D: Mirror"
+],
+"correct_answer": "A"
+}
+]
+},
+
+"fill_in_blanks": {
+"difficulty": "Dfficult",
+"number_of_questions": 5,
+"selected_words": [
+"wardrobe",
+"refrigerator",
+"toothbrush",
+"curtains",
+"appliances"
+],
+"questions": [
+{
+"question": "A _______ is a piece of furniture used to store folded clothes and hanging garments in the bedroom.",
+"answer": "wardrobe"
+},
+{
+"question": "A _______ keeps food cold and fresh so it does not spoil quickly.",
+"answer": "refrigerator"
+},
+{
+"question": "You use a _______ with toothpaste every morning and night to keep your teeth clean.",
+"answer": "toothbrush"
+},
+{
+"question": "_______ are often made of fabric and are hung at windows to block sunlight and provide privacy.",
+"answer": "curtains"
+},
+{
+"question": "Electrical _______ such as a microwave or blender should be unplugged when not in use for safety.",
+"answer": "appliances"
+}
+]
+},
+"true_false": {
+"difficulty": "Medium",
+"number_of_questions": 5,
+"questions": [
+{
+"question": "A pillow is commonly found in the bedroom and is used to support your head while sleeping.",
+"answer": true
+},
+{
+"question": "A cutting board is mainly used for brushing your teeth.",
+"answer": false
+},
+{
+"question": "It is a good habit to return household items to their proper place after using them.",
+"answer": true
+},
+{
+"question": "Sharp knives should be stored within easy reach of young children.",
+"answer": false
+},
+{
+"question": "A bookshelf in the living room is used to organize and store books.",
+"answer": true
+}
+]
+},
+"sequencing": {
+"difficulty": "Medium",
+"number_of_questions": 1,
+"questions": [
+{
+"question": "Put the following steps in the correct order for preparing a simple snack using common kitchen items.",
+"steps": [
+"A: Wash your hands at the sink before handling food.",
+"B: Take ingredients out of the refrigerator.",
+"C: Use a cutting board and knife to prepare the food safely.",
+"D: Place the prepared snack on a clean plate.",
+"E: Wipe the counter and return items to their proper places."
+],
+"correct_order": [
+"A",
+"B",
+"C",
+"D",
+"E"
+]
+}
+]
+},
+"matching": {
+"difficulty": "Easy",
+"number_of_questions": 1,
+"questions": [
+{
+"question": "Match each household item to the room where it is most commonly found.",
+"left_items": [
+"A: Toothbrush",
+"B: Sofa",
+"C: Stove",
+"D: Bed",
+"E: Towel"
+],
+"right_items": [
+"1: Bedroom",
+"2: Bathroom",
+"3: Kitchen",
+"4: Living room",
+"5: Bathroom"
+],
+"correct_pairs": [
+"A2",
+"B4",
+"C3",
+"D1",
+"E5"
+]
+}
+]
+}
+},
+"workbench": {
+"wordbank": [
+{
+"word": "Refrigerator",
+"explanation": "An appliance that keeps food cold and fresh so it does not spoil quickly."
+},
+{
+"word": "Wardrobe",
+"explanation": "A piece of furniture used to store folded clothes and hanging garments in the bedroom."
+},
+{
+"word": "Appliances",
+"explanation": "Electrical devices, such as a microwave or blender, used for specific household tasks."
+}
+],
+"notes": [
+"Name three items you would find in a kitchen and explain what each one is used for.",
+"What material are curtains usually made from, and why is that material a good choice?",
+"List two safety habits you should follow when using household appliances."
+]
+}
+}

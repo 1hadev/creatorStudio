@@ -20,4 +20,4 @@ Build a feature that takes a teacher's free-text chapter description, structures
 2. **Backend** — Implement a backend that ingests the structured format and exposes it via a REST API.
 3. **Frontend** — Build a dashboard that displays the structured chapter in a clean, intuitive layout.
 
-A scaffolding is provided here, feel free to use and modify as you wanted.
+A scaffolding is provided here, feel free to use and modify  as you wanted.
