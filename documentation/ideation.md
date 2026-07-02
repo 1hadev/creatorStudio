@@ -9,15 +9,17 @@ This is a full‑stack web application that helps teachers structure raw chapter
 4. Design - Custom Dark theme, Inspired by Codedex typgraphy and design elements due to feature matchings, and layouting like moodle/canvas 
 
 # Key Features Explanations
-1. ![alt text](image.png)
+1. 
+![alt text](image.png)
 Header and Hero Element -- A simple layout , with hero div text x,y based transformations to give a animating feel for adding more dynamic features to the site 
-
-2. ![alt text](image-1.png)
+---
+2. 
+![alt text](image-1.png)
 2.1. Course Card with General Studies (Our course in the database) and some dummy generated course divs for visual satisfaction.
 2.2. Comes with a open button which leads to our main content/details page. 
-
-
-3. ![alt text](image-2.png)
+---
+3.
+ ![alt text](image-2.png)
 3.1. A simple layout with a sidebar for navigation with dynamic feature added, such as state changes when buttons of div can be clicked to toggle the content of the content-div in the page
 
 3.2 The objective is a fixed element, and the sidebar is a sticky element
@@ -25,6 +27,7 @@ Header and Hero Element -- A simple layout , with hero div text x,y based transf
 3.3. The back to courses button changes the view state of the site, and lead us to parsing of the home page. 
 
 3.4 Nav Bar can be collapsed/exposed (another dynamic feature added using react state)
+---
 
 # AI Integrity
 The home page design was primarily done by myself, by taking inspiration from codedexs' learning platform as shown below: 
