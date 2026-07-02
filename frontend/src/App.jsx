@@ -40,7 +40,7 @@ function HeroSection() {
             <p>Preview everything with a clean, interactive side‑by‑side layout.</p>
           </div>
         </div>
-        <button className="hero-btn">Get Started</button>
+       <a href="https://www.makersparkedu.com/"><button className="hero-btn">About Us</button></a>
       </div>
     </section>
   );
